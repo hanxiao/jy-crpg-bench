@@ -18,7 +18,7 @@ node Scripts/build-open-client.mjs
 
 The build copies only the package lock, Pi extension and container adapter
 into a temporary context. It never sends the game, repository, credentials,
-recordings or other runs to the builder. The image includes pinned Pi 0.84.4,
+recordings or other runs to the builder. The image includes pinned Pi 1.12.0,
 Node 24.7.0, Python 3, NumPy, Pillow, OpenCV and curl. Debian packages are
 resolved when building; keep the same built image for repeated runs.
 Extra dependencies must be installed in an audited client image before play,

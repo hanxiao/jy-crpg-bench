@@ -13,6 +13,6 @@
     "test:replay": "node --test Scripts/test-replay.mjs server/test_video_export_ui.js server/test_saved_history_ui.js server/test_game_keyboard.js"
   },
   "dependencies": {
-    "@earendil-works/pi-coding-agent": "0.84.4"
+    "@earendil-works/pi-coding-agent": "1.12.0"
   }
 }

@@ -61,7 +61,7 @@ if [[ ! -x "$PI_BIN" ]]; then
   exit 1
 fi
 if ! node -e 'const [major, minor] = process.versions.node.split(".").map(Number); process.exit(major > 22 || (major === 22 && minor >= 19) ? 0 : 1)'; then
-  print -u2 "Pi 0.84.4 requires Node >=22.19.0; found $(node --version)"
+  print -u2 "Pi 1.12.0 requires Node >=22.19.0; found $(node --version)"
   exit 1
 fi
 PI_VERSION="$(node -p 'require(process.argv[1]).dependencies["@earendil-works/pi-coding-agent"]' "$ROOT/package.json")"

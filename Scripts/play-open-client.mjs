@@ -65,7 +65,7 @@ async function launch() {
   const env = process.env;
   const runtime = env.QUNXIA_CONTAINER_RUNTIME || "docker";
   if (!["docker", "podman"].includes(runtime)) throw new Error("QUNXIA_CONTAINER_RUNTIME must be docker or podman");
-  const image = env.QUNXIA_CLIENT_IMAGE || "jy-crpg-pi-client:0.84.4";
+  const image = env.QUNXIA_CLIENT_IMAGE || "jy-crpg-pi-client:1.12.0";
   if (image.startsWith("-")) throw new Error("invalid client image");
   if (!env.QUNXIA_LLM_MODEL?.includes("/")) throw new Error("set QUNXIA_LLM_MODEL=provider/model");
   const gameApi = gameEndpoint(env.QUNXIA_API || "");

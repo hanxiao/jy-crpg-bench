@@ -237,7 +237,7 @@ The sessions in the paper ran stock pi with the prompt from the leaderboard
 page and pi's own four tools. `pi-agent/` is a separate harness that gives the
 model game tools instead.
 
-`pi-agent/` is a complete harness on [pi](https://pi.dev), pinned to 0.84.4 in
+`pi-agent/` is a complete harness on [pi](https://pi.dev), pinned to 1.12.0 in
 `package-lock.json` (Node 22.19 or newer). Supply an OpenAI-compatible or Gemini
 endpoint and a vision model.
 
@@ -422,7 +422,7 @@ first run answered 410) is stopped at once, the job records
 `second_session`, and the extra session is withdrawn: it ends on the spot
 under reason `withdrawn`, keeps its record and video, and the board leaves it
 out of the standings and hides its card with the short runs. The runner
-refuses a pi older than 0.84.4, the version it was verified with. Every
+refuses a pi older than 0.84.4. Every
 job's shell gets the same Python first on its PATH: uv-managed Python 3.12.11
 with the pins in `Scripts/toolkit.txt` (numpy, OpenCV, Pillow, SciPy,
 scikit-image, matplotlib, requests, and RapidOCR, which reads the game's

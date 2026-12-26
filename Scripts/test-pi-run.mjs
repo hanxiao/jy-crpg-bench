@@ -10,7 +10,7 @@ import {
   clampThinkingLevel,
   getSupportedThinkingLevels,
   streamSimple,
-} from "../node_modules/@earendil-works/pi-coding-agent/node_modules/@earendil-works/pi-ai/dist/compat.js";
+} from "@earendil-works/pi-ai/compat";
 
 const root = join(fileURLToPath(new URL(".", import.meta.url)), "..");
 const prepare = join(root, "Scripts", "prepare-pi-run.mjs");
@@ -423,8 +423,7 @@ test("a benchmark end is an answer on every tool, not a tool failure", async () 
     await readFile(join(root, "pi-agent", "extensions", "qunxia", "index.ts"), "utf8"),
   );
   await symlink(
-    join(root, "node_modules", "@earendil-works", "pi-coding-agent",
-         "node_modules", "typebox"),
+    join(root, "node_modules", "typebox"),
     join(stage, "node_modules", "typebox"),
   );
 

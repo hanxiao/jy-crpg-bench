@@ -15,7 +15,7 @@ function client(t, directory, base, id) {
   const env = Object.fromEntries(Object.entries(process.env).filter(([key]) => !key.startsWith("QUNXIA_")));
   const child = spawn(process.execPath, [join(root, "Scripts/play-open-client.mjs"), "-p", id], {
     env: { ...env, QUNXIA_CONTAINER_RUNTIME: process.env.QUNXIA_CONTAINER_RUNTIME || "docker",
-      QUNXIA_CLIENT_IMAGE: process.env.QUNXIA_CLIENT_IMAGE || "jy-crpg-pi-client:0.84.4",
+      QUNXIA_CLIENT_IMAGE: process.env.QUNXIA_CLIENT_IMAGE || "jy-crpg-pi-client:1.12.0",
       QUNXIA_LLM_MODEL: "fixture-google/gemini-3.8-flash", QUNXIA_LLM_BASE_URL: `${base}/v1beta`,
       QUNXIA_LLM_API: "google-generative-ai", QUNXIA_LLM_REASONING: "1", QUNXIA_THINKING: "high",
       QUNXIA_LLM_API_KEY: "host-only-key", QUNXIA_API: `${base}/s/${id}/t/token-${id}/api`,

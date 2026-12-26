@@ -7,7 +7,7 @@ import { spawn } from "node:child_process";
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const runtime = process.env.QUNXIA_CONTAINER_RUNTIME || "docker";
-const image = process.env.QUNXIA_CLIENT_IMAGE || "jy-crpg-pi-client:0.84.4";
+const image = process.env.QUNXIA_CLIENT_IMAGE || "jy-crpg-pi-client:1.12.0";
 if (!["docker", "podman"].includes(runtime)) throw new Error("use docker or podman");
 if (image.startsWith("-")) throw new Error("invalid image name");
 const context = await mkdtemp(join(tmpdir(), "qunxia-client-image-"));
